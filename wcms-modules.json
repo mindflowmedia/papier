@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "themes": {
+    "papier": {
+      "name": "Papier",
+      "repo": "https://github.com/mindflowmedia/papier/tree/master",
+      "zip": "https://github.com/mindflowmedia/papier/archive/master.zip",
+      "summary": "Modernes, redaktionelles Design mit warmen Papiertönen, Playfair Display + DM Sans, Sticky Header, Scroll-Reveal und Goldakzenten.",
+      "version": "1.0.0",
+      "image": "https://raw.githubusercontent.com/mindflowmedia/papier/master/preview.jpg"
+    }
+  }
+}
